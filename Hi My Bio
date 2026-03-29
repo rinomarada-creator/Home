@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HIMO BIO – عالمك بوصلة واحدة</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            background: linear-gradient(135deg, #1a2a3a 0%, #0f1a24 100%);
+            color: #ffffff;
+            line-height: 1.6;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1100px;
+            width: 100%;
+            margin: 0 auto;
+        }
+
+        /* الهيدر */
+        .header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .avatar {
+            width: 100px;
+            height: 100px;
+            background: linear-gradient(135deg, #ffb347, #ff8c00);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 3rem;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            background: linear-gradient(135deg, #fff, #ffb347);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            color: #ddd;
+        }
+
+        /* شبكة البطاقات (مشابهة للقارات) */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin: 40px 0;
+        }
+
+        .card {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 30px 20px;
+            text-align: center;
+            transition: transform 0.3s ease, background 0.3s ease;
+            cursor: pointer;
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            background: rgba(255,255,255,0.2);
+            border-color: #ffb347;
+        }
+
+        .card-icon {
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            font-size: 1.6rem;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+
+        /* زر الرابط الرئيسي */
+        .main-link {
+            display: block;
+            background: linear-gradient(135deg, #ffb347, #ff8c00);
+            text-align: center;
+            padding: 15px;
+            border-radius: 50px;
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            font-size: 1.2rem;
+            margin: 20px 0;
+            transition: 0.3s;
+            border: none;
+        }
+
+        .main-link:hover {
+            transform: scale(1.02);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+
+        /* روابط التواصل */
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 40px;
+            flex-wrap: wrap;
+        }
+
+        .social-link {
+            background: rgba(255,255,255,0.1);
+            padding: 10px 20px;
+            border-radius: 40px;
+            text-decoration: none;
+            color: white;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: 0.3s;
+        }
+
+        .social-link:hover {
+            background: #ff8c00;
+            transform: translateY(-3px);
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            font-size: 0.8rem;
+            opacity: 0.6;
+        }
+
+        @media (max-width: 700px) {
+            h1 { font-size: 1.8rem; }
+            .grid { gap: 15px; }
+            .card { padding: 20px 15px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="avatar">🌿</div>
+            <h1>HIMO BIO</h1>
+            <p class="subtitle">عالمكِ بوصلة واحدة – اكتشفي مجتمع الجمال الطبيعي</p>
+        </div>
+
+        <div class="grid">
+            <div class="card" onclick="window.open('https://wa.me/212600000000', '_blank')">
+                <div class="card-icon">📱</div>
+                <h3>واتساب</h3>
+                <p>تواصل مباشر مع فريق الدعم</p>
+            </div>
+            <div class="card" onclick="window.open('https://instagram.com', '_blank')">
+                <div class="card-icon">📸</div>
+                <h3>إنستغرام</h3>
+                <p>شاهدي التحولات الحقيقية</p>
+            </div>
+            <div class="card" onclick="window.open('https://t.me', '_blank')">
+                <div class="card-icon">💬</div>
+                <h3>تيليجرام</h3>
+                <p>مجتمع نسائي داعم</p>
+            </div>
+            <div class="card" onclick="window.open('https://facebook.com', '_blank')">
+                <div class="card-icon">👍</div>
+                <h3>فيسبوك</h3>
+                <p>مجموعة سرية للعضوات</p>
+            </div>
+        </div>
+
+        <a href="#" class="main-link">🛒 اطلبي الآن HIMO BIO – خصم 40%</a>
+
+        <div class="social-links">
+            <a href="#" class="social-link">🌍 مدونة الجمال</a>
+            <a href="#" class="social-link">🎥 فيديوهات النتائج</a>
+            <a href="#" class="social-link">⭐ آراء العميلات</a>
+        </div>
+
+        <footer>
+            © 2026 HIMO BIO – عالمكِ بوصلة واحدة | صنع في الطبيعة
+        </footer>
+    </div>
+
+    <script>
+        // يمكنك إضافة أي كود تفاعلي هنا
+        console.log("مرحباً بك في صفحة HIMO BIO – مثل Hi My Bio تماماً");
+    </script>
+</body>
+</html>
